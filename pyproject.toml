@@ -1,0 +1,9 @@
+[project]
+name = "comfyui-lora-manager"
+description = "LoRA 管理器：节点内分组与整组开关、真实文件夹树、三件套检测、Civitai 原链接与资料补齐、触发词编辑。"
+version = "1.0.2"
+requires-python = ">=3.9"
+dependencies = []
+
+[tool.comfy]
+DisplayName = "ComfyUI-LoraManager"

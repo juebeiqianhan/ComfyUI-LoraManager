@@ -1,0 +1,32 @@
+# Python bytecode / cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE & OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs & temp
+*.log
+*.tmp
+*.bak
+~$*
+
+# Secrets & local env
+.env
+.env.*
+*.pem
+*.key
+
+# ComfyUI runtime data (generated under user/, not part of the plugin)

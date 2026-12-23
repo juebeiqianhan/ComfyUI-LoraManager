@@ -1,0 +1,42 @@
+ComfyUI-LoraManager 安装说明
+========================================
+
+【安装步骤】
+1. 把整个 ComfyUI-LoraManager 文件夹复制到目标设备的
+   ComfyUI/custom_nodes/ 目录下。
+   正确结构示例：
+     ComfyUI/custom_nodes/ComfyUI-LoraManager/__init__.py
+     ComfyUI/custom_nodes/ComfyUI-LoraManager/web/lora_manager.js
+2. 重启 ComfyUI。
+3. 在画布节点搜索框输入「LoRA 管理器」或「LoraManager」即可找到节点。
+
+【依赖】
+无需额外安装任何 pip 包。
+依赖 ComfyUI 自带的 aiohttp / comfy / folder_paths 模块。
+要求 Python 3.9 及以上（秋叶整合包自带环境通常满足）。
+
+【数据存放位置】
+插件资料保存在 ComfyUI 的 user 目录下，首次启动自动扫描生成，无需手动准备：
+  ComfyUI/user/lora_manager/library.json   LoRA 资料、触发词、收藏、标签
+  ComfyUI/user/lora_manager/groups.json    分组收藏状态
+
+【主要功能】
+- 左侧真实文件夹树、搜索、多标签 AND 筛选
+- 中间带封面卡片，右侧独立详情栏
+- 三件套检测：同名 TXT / 同名图片 / info.json
+- Civitai 哈希查原链接；补齐资料只写 TXT，不下载封面
+- 节点内分组、组开关、组收藏、组改名与删除
+- 左侧「已选 LoRA」视图与「收藏组」视图（一键加入节点）
+- 封面手动上传：详情栏「封面」按钮或节点行「...」菜单
+
+【注意事项】
+- 编辑资料：在「整段提示词」文本框粘贴内容后，直接点「保存资料」即可，
+  会自动按行拆成触发词；也可点「按行拆分成绿框」逐条写备注。
+- 补齐资料不会下载封面图片，封面请用上面的上传入口自己添加。
+- Civitai 查询需要联网；查不到会如实提示，不影响本地功能。
+- 卸载：直接删除 custom_nodes/ComfyUI-LoraManager 文件夹即可。
+  若想彻底清空资料，再删除 user/lora_manager 文件夹。
+
+【版本记录】
+v1.0.1  修复编辑资料时「整段提示词」文本框内容直接点保存会丢失的问题
+v1.0.0  初始版本
